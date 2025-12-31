@@ -1,0 +1,33 @@
+{
+  "name": "SMSPortalAPI",
+  "version": "1.0.0",
+  "description": "Send sms by using USB Modem (GSM) or Phone",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:mdhsumon/sms-portal-api.git"
+  },
+  "scripts": {
+    "dev": "nodemon",
+    "start:bundle": "node dist/bundle.js",
+    "build": "rm -rf dist && npm run build"
+  },
+  "author": "Md Delower Hossain",
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^6.16.3",
+    "bcrypt": "^6.0.0",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "pg": "^8.16.3",
+    "prisma": "^6.16.3"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^6.0.0",
+    "@types/express": "^4.17.12",
+    "@types/node": "^15.12.5",
+    "esbuild": "0.25.9",
+    "ts-loader": "^9.5.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

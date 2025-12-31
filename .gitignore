@@ -1,0 +1,13 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+# Prisma generated client
+generated/
+
+# Prisma migration files (if you're not managing them with version control)
+prisma/migrations/
+
+# Other common files
+.DS_Store
+*.log

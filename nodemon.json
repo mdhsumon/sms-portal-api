@@ -1,0 +1,6 @@
+{
+    "watch": ["src", "index.ts"],
+    "ext": "ts",
+    "ignore": ["src/test/**/*.spec.ts", "src/test/**/*.ts"],
+    "exec": "ts-node ./index.ts"
+}
